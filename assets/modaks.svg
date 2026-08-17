@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 500">
+<defs>
+  <radialGradient id="bg" cx="48%" cy="35%" r="75%">
+    <stop offset="0" stop-color="#35231a"/>
+    <stop offset=".55" stop-color="#171210"/>
+    <stop offset="1" stop-color="#080808"/>
+  </radialGradient>
+  <linearGradient id="choc" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7b4830"/>
+    <stop offset=".38" stop-color="#402116"/>
+    <stop offset="1" stop-color="#1b0d09"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#edd39d"/>
+    <stop offset=".45" stop-color="#b78948"/>
+    <stop offset="1" stop-color="#6d4923"/>
+  </linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
+</defs>
+<rect width="660" height="500" fill="url(#bg)"/><ellipse cx="335" cy="420" rx="210" ry="50" fill="#000" opacity=".5"/>
+<g filter="url(#shadow)">
+<g transform="translate(115 100) scale(.75)"><path d="M160 0c25 78 125 125 125 245 0 110-76 170-140 170S0 355 0 245C0 130 100 78 130 0l16 55z" fill="url(#choc)"/><path d="M140 55 68 285M157 55l58 230M36 180h205M26 265h225M48 340h185" stroke="#80503b" stroke-width="8" opacity=".65"/></g>
+<g transform="translate(330 125) scale(.62)"><path d="M160 0c25 78 125 125 125 245 0 110-76 170-140 170S0 355 0 245C0 130 100 78 130 0l16 55z" fill="url(#choc)"/><path d="M140 55 68 285M157 55l58 230M36 180h205M26 265h225M48 340h185" stroke="#80503b" stroke-width="8" opacity=".65"/></g>
+</g></svg>

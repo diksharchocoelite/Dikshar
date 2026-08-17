@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820">
+
+<defs>
+  <radialGradient id="bg" cx="48%" cy="35%" r="75%">
+    <stop offset="0" stop-color="#35231a"/>
+    <stop offset=".55" stop-color="#171210"/>
+    <stop offset="1" stop-color="#080808"/>
+  </radialGradient>
+  <linearGradient id="choc" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7b4830"/>
+    <stop offset=".38" stop-color="#402116"/>
+    <stop offset="1" stop-color="#1b0d09"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#edd39d"/>
+    <stop offset=".45" stop-color="#b78948"/>
+    <stop offset="1" stop-color="#6d4923"/>
+  </linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
+</defs>
+
+<rect width="1200" height="820" fill="url(#bg)"/>
+<circle cx="922" cy="160" r="185" fill="#704225" opacity=".15"/>
+<ellipse cx="720" cy="650" rx="410" ry="90" fill="#000" opacity=".55"/>
+<g filter="url(#shadow)">
+  <g transform="translate(465 255)">
+    <rect width="270" height="225" rx="28" fill="url(#choc)"/>
+    <rect x="24" y="25" width="222" height="175" rx="20" fill="none" stroke="#8e5639" stroke-width="7"/>
+    <g fill="#d6a66c">
+      <ellipse cx="72" cy="68" rx="20" ry="14" transform="rotate(-28 72 68)"/>
+      <ellipse cx="123" cy="94" rx="17" ry="12" transform="rotate(22 123 94)"/>
+      <ellipse cx="181" cy="62" rx="18" ry="12" transform="rotate(-9 181 62)"/>
+      <ellipse cx="195" cy="136" rx="17" ry="12" transform="rotate(30 195 136)"/>
+      <circle cx="74" cy="145" r="10"/>
+      <circle cx="145" cy="155" r="9"/>
+    </g>
+  </g>
+  <g transform="translate(708 195) rotate(5)">
+    <rect width="250" height="210" rx="27" fill="url(#choc)"/>
+    <g fill="#d5a46a"><circle cx="52" cy="55" r="13"/><circle cx="112" cy="35" r="9"/><circle cx="174" cy="61" r="12"/><circle cx="205" cy="133" r="10"/><circle cx="94" cy="145" r="12"/></g>
+  </g>
+  <g transform="translate(765 410) rotate(-4)">
+    <rect width="265" height="220" rx="28" fill="url(#choc)"/>
+    <rect x="25" y="25" width="215" height="170" rx="18" fill="none" stroke="#8e5639" stroke-width="7"/>
+    <g fill="#d6a66c"><ellipse cx="70" cy="68" rx="20" ry="13"/><ellipse cx="128" cy="113" rx="18" ry="12"/><ellipse cx="189" cy="73" rx="17" ry="11"/><circle cx="76" cy="150" r="10"/><circle cx="198" cy="147" r="11"/></g>
+  </g>
+  <g transform="translate(392 470) rotate(-7)">
+    <rect width="285" height="230" rx="30" fill="url(#choc)"/>
+    <g fill="#d5a46a"><circle cx="57" cy="52" r="13"/><circle cx="120" cy="75" r="10"/><circle cx="205" cy="48" r="12"/><circle cx="240" cy="135" r="10"/><circle cx="150" cy="165" r="13"/></g>
+  </g>
+</g>
+<g opacity=".9" fill="#aa7544">
+  <circle cx="1060" cy="540" r="12"/><circle cx="1090" cy="577" r="8"/><circle cx="1025" cy="600" r="7"/>
+  <circle cx="340" cy="620" r="9"/><circle cx="300" cy="590" r="6"/>
+</g>
+</svg>
