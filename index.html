@@ -24,6 +24,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/styles.css" rel="stylesheet">
+  <link href="css/cart.css" rel="stylesheet">
 </head>
 <body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100">
 
@@ -50,7 +51,7 @@
           <li class="nav-item"><a class="nav-link" href="#delivery">Delivery</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
-        <button class="btn btn-outline-gold order-trigger" data-product="Customized Chocolate">
+        <button class="btn btn-outline-gold order-trigger">
           <i class="bi bi-whatsapp me-2"></i>Order on WhatsApp
         </button>
       </div>
@@ -147,7 +148,7 @@
               <div class="p-4">
                 <h3>Customized Gift Boxes</h3>
                 <p>Curated chocolate gifts for meaningful moments.</p>
-                <button class="btn btn-outline-gold w-100 order-trigger" data-product="Customized Gift Boxes"><i class="bi bi-whatsapp me-2"></i> Learn more</button>
+                <button class="btn btn-outline-gold w-100" data-bs-toggle="modal" data-bs-target="#customGiftModal"><i class="bi bi-whatsapp me-2"></i> Learn more</button>
               </div>
             </article>
           </div>
@@ -182,7 +183,7 @@
                     <span class="price-value">211</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Assorted Modaks, Box of 11 pieces, ₹211"><i class="bi bi-whatsapp me-2"></i>Pre-Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Assorted Modaks, Box of 11 pieces, ₹211"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -206,7 +207,7 @@
                     <span class="price-value">211</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Dark Chocolate Modaks, Box of 11 pieces, ₹211"><i class="bi bi-whatsapp me-2"></i>Pre-Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Dark Chocolate Modaks, Box of 11 pieces, ₹211"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -230,7 +231,7 @@
                     <span class="price-value">211</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Gulkand Modaks, Box of 11 pieces, ₹211"><i class="bi bi-whatsapp me-2"></i>Pre-Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Gulkand Modaks, Box of 11 pieces, ₹211"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -254,7 +255,7 @@
                     <span class="price-value">211</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Milk Chocolate Modaks, Box of 11 pieces, ₹211"><i class="bi bi-whatsapp me-2"></i>Pre-Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Milk Chocolate Modaks, Box of 11 pieces, ₹211"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -278,7 +279,7 @@
                     <span class="price-value">211</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Paan Modaks, Box of 11 pieces, ₹211"><i class="bi bi-whatsapp me-2"></i>Pre-Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Paan Modaks, Box of 11 pieces, ₹211"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -302,7 +303,7 @@
                     <span class="price-value">211</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Roasted Almond Modaks, Box of 11 pieces, ₹211"><i class="bi bi-whatsapp me-2"></i>Pre-Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Roasted Almond Modaks, Box of 11 pieces, ₹211"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -326,7 +327,7 @@
                     <span class="price-value">211</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Triple-Layer Modaks, Box of 11 pieces, ₹211"><i class="bi bi-whatsapp me-2"></i>Pre-Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Triple-Layer Modaks, Box of 11 pieces, ₹211"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -350,7 +351,7 @@
                     <span class="price-value">211</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="White Chocolate Modaks, Box of 11 pieces, ₹211"><i class="bi bi-whatsapp me-2"></i>Pre-Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="White Chocolate Modaks, Box of 11 pieces, ₹211"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -396,7 +397,7 @@
                     <span class="price-value">560</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Fruit & Nut Mini Chocolate Bar, set of 4 (64gx4), ₹560"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Fruit & Nut Mini Chocolate Bar, set of 4 (64gx4), ₹560"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -420,7 +421,7 @@
                     <span class="price-value">250</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Roasted Almond Chocolate Bar, 1 bar (150g), ₹250"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Roasted Almond Chocolate Bar, 1 bar (150g), ₹250"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -444,7 +445,7 @@
                     <span class="price-value">350</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Kunafa Chocolate Bar, 1 bar (210g), ₹350"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Kunafa Chocolate Bar, 1 bar (210g), ₹350"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -487,7 +488,7 @@
                     <span class="price-value">180</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Roasted Almond Chocolate Bites, Pack of 9, ₹180"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Roasted Almond Chocolate Bites, Pack of 9, ₹180"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -519,7 +520,7 @@
                     <span class="price-value">200</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Coconut Delight Chocolate Bites, Pack of 10, ₹200"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Coconut Delight Chocolate Bites, Pack of 10, ₹200"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -546,7 +547,7 @@
                     <span class="price-value">225</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Assorted Chocolate Bites, Pack of 9, ₹225"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Assorted Chocolate Bites, Pack of 9, ₹225"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -570,7 +571,7 @@
                     <span class="price-value">80</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Dark Chocolate Sticks, Pack of 8, ₹80"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Dark Chocolate Sticks, Pack of 8, ₹80"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -594,7 +595,7 @@
                     <span class="price-value">120</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Milk Chocolate Sticks, Pack of 8, ₹120"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Milk Chocolate Sticks, Pack of 8, ₹120"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -618,7 +619,7 @@
                     <span class="price-value">120</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="White Chocolate Sticks, Pack of 8, ₹120"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="White Chocolate Sticks, Pack of 8, ₹120"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -642,7 +643,7 @@
                     <span class="price-value">160</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Paan Chocolate Sticks, Pack of 8, ₹160"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Paan Chocolate Sticks, Pack of 8, ₹160"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -666,7 +667,7 @@
                     <span class="price-value">160</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Mango Chocolate Sticks, Pack of 8, ₹160"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Mango Chocolate Sticks, Pack of 8, ₹160"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -690,7 +691,7 @@
                     <span class="price-value">160</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger variant-order-button" data-product="Rasmalai Chocolate Sticks, Pack of 8, ₹160"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Rasmalai Chocolate Sticks, Pack of 8, ₹160"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -714,7 +715,7 @@
                     <span class="price-value">160</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger" data-product="Rose Chocolate Sticks, Pack of 8, ₹160"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Rose Chocolate Sticks, Pack of 8, ₹160"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -738,7 +739,7 @@
                     <span class="price-value">160</span>
                   </strong>
                 </div>
-                <button class="btn btn-outline-gold w-100 order-trigger" data-product="Strawberry Chocolate Sticks, Pack of 8, ₹160"><i class="bi bi-whatsapp me-2"></i>Order now</button>
+                <button class="btn btn-outline-gold w-100 add-to-order" data-product="Strawberry Chocolate Sticks, Pack of 8, ₹160"><i class="bi bi-bag-plus me-2"></i>Add to order</button>
               </div>
             </article>
           </div>
@@ -755,7 +756,7 @@
               <p class="section-label">MAKE IT PERSONAL</p>
               <h2>Create a Box for Someone Special</h2>
               <p>Choose flavours, quantity, box size and a personal message. Ideal for birthdays, festivals, weddings, return gifts and corporate occasions.</p>
-              <button class="btn btn-gold order-trigger" data-product="Customized Gift Boxes"><i class="bi bi-whatsapp me-2"></i>Discuss your gift box</button>
+              <button class="btn btn-gold" data-bs-toggle="modal" data-bs-target="#customGiftModal"><i class="bi bi-gift me-2"></i>Discuss your gift box</button>
             </div>
             <div class="col-lg-7">
               <img class="img-fluid rounded-1" src="assets/gift-box.svg" alt="Custom Dikshar chocolate gift box">
@@ -835,12 +836,8 @@
                   </footer>
                 </blockquote>
 
-                <button
-                  class="btn btn-outline-gold order-trigger"
-                  data-product="I don't know what I want yet, I want to talk to the chocolatier"
-                  type="button"
-                >
-                  <i class="bi bi-whatsapp me-2"></i>
+                <button class="btn btn-outline-gold" type="button" data-bs-toggle="modal" data-bs-target="#customGiftModal">
+                  <i class="bi bi-chat-dots me-2"></i>
                   Talk to the Chocolatier
                 </button>
 
@@ -907,7 +904,7 @@
               <p>Share a few details. The form will prepare a WhatsApp message for Dikshar. <br>You don't need to pay right away.</p>
             </div>
             <div class="col-lg-5 text-lg-end">
-              <button class="btn btn-gold btn-lg order-trigger" data-product="Chocolate order"><i class="bi bi-whatsapp me-2"></i>Start an order</button>
+              <button class="btn btn-gold btn-lg order-trigger"><i class="bi bi-whatsapp me-2"></i>Start an order</button>
             </div>
           </div>
         </div>
@@ -950,7 +947,88 @@
     </div>
   </footer>
 
-  <button class="floating-whatsapp order-trigger" data-product="I don't know what I want yet, I want to talk to the chocolatier" aria-label="Order on WhatsApp"><i class="bi bi-whatsapp"></i></button>
+  <button class="floating-whatsapp order-trigger d-none" data-product="I don't know what I want yet, I want to talk to the chocolatier" aria-label="Order on WhatsApp"><i class="bi bi-whatsapp"></i></button>
+  <button type="button" class="floating-order" id="floatingOrderButton" aria-label="View your order">
+      <i class="bi bi-bag"></i>
+      <span class="floating-order-text">
+          Order
+      </span>
+      <span class="cart-count" id="cartCount">
+          0
+      </span>
+  </button>
+
+  <div class="modal fade" id="customGiftModal" tabindex="-1" aria-labelledby="customGiftModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-light">
+        <div class="modal-header border-secondary">
+          <div>
+            <p class="section-label mb-1">CUSTOM GIFT</p>
+            <h2 class="modal-title fs-4" id="customGiftModalLabel">
+                Talk to chocolatier
+            </h2>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-secondary mb-4">
+            Tell us what you have in mind, whether it is a customized gift, a special order, or a question about our chocolates.
+          </p>
+          <form id="customGiftForm" novalidate>
+            <div class="row g-3">
+              <div class="col-12">
+                <label for="giftCustomerName" class="form-label">
+                  Your name *
+                </label>
+                <input type="text" class="form-control" id="giftCustomerName" required>
+              </div>
+              <div class="col-12">
+                <label for="giftCustomerPhone" class="form-label">
+                  WhatsApp number *
+                </label>
+                <div class="input-group">
+                  <span class="input-group-text">+91</span>
+                  <input type="tel" class="form-control" id="giftCustomerPhone" placeholder="123-456-78-90" inputmode="numeric" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label for="giftCity" class="form-label">Delivery city</label>
+                <input type="text" class="form-control" id="giftCity">
+              </div>
+              <div class="col-md-6">
+                <label for="giftDate" class="form-label">
+                  Required date
+                </label>
+                <input type="date" class="form-control" id="giftDate">
+              </div>
+              <div class="col-12">
+                <label for="giftDetails" class="form-label">
+                  How can we help? *
+                </label>
+                <textarea class="form-control" id="giftDetails" rows="4" placeholder="Tell us about your idea, occasion, preferred chocolates, packaging, quantity, budget, or any questions you have." required></textarea>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="giftPrivacyConsent" required>
+                  <label class="form-check-label small text-secondary" or="giftPrivacyConsent">
+                    I agree to the
+                    <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer" class="footer-link">
+                        Privacy Policy
+                    </a>.
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div class="alert mt-4 d-none" id="giftFormNotice" role="alert"></div>
+            <button type="submit" class="btn btn-gold w-100 mt-4">
+              <i class="bi bi-whatsapp me-2"></i>
+              Discuss on WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="orderModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg">
@@ -964,6 +1042,32 @@
         </div>
         <form id="orderForm" novalidate>
           <div class="modal-body">
+            <div class="order-cart-section" id="orderCartSection">
+              <div class="order-cart-header">
+                  <div>
+                      <p class="section-label mb-1">YOUR ORDER</p>
+                      <h3>Selected chocolates</h3>
+                  </div>
+
+                  <button
+                      type="button"
+                      class="clear-cart-button"
+                      id="clearCartButton">
+                      Clear
+                  </button>
+              </div>
+
+              <div id="cartItems" class="cart-items"></div>
+
+              <div class="cart-total-row">
+                  <span>Total</span>
+
+                  <strong>
+                      ₹<span id="cartTotal">0</span>
+                  </strong>
+              </div>
+              <div class="minimum-order-status" id="minimumOrderStatus"></div>
+            </div>
             <div class="row g-3">
               <div class="col-md-6">
                 <label for="customerName" class="form-label">Your name *</label>
@@ -984,49 +1088,6 @@
                 <div class="invalid-feedback">
                     Please enter a valid Indian mobile number.
                 </div>
-              </div>
-              <div class="col-md-7">
-                <label for="productName" class="form-label">Product or collection *</label>
-                <select class="form-select" id="productName" required>
-                  <option value="">Choose…</option>
-                  <option>Roasted Almond Chocolate Bar, 1 bar, 150g</option>
-                  <option>Kunafa Chocolate Bar, 1 bar, 210g</option>
-                  <option>Fruit & Nut Mini Chocolate Bar, set of 4 (64gx4)</option>
-                  <option>Roasted Almond Chocolate Bites, Pack of 9, ₹180</option>
-                  <option>Roasted Almond Chocolate Bites, Pack of 18, ₹360</option>
-                  <option>Roasted Almond Chocolate Bites, Pack of 27, ₹540</option>
-                  <option>Gulkand Chocolate Bites, box of 18 pieces</option>
-                  <option>Coconut Delight Chocolate Bites, Pack of 10, ₹200</option>
-                  <option>Coconut Delight Chocolate Bites, Pack of 25, ₹500</option>
-                  <option>Coconut Delight Chocolate Bites, Pack of 50, ₹1000</option>
-                  <option>Paan Chocolate Bites, box of 18 pieces</option>
-                  <option>Assorted Chocolate Bites, Pack of 9, ₹225</option>
-                  <option>Assorted Chocolate Bites, Pack of 18, ₹450</option>
-                  <option>Dark Chocolate Sticks, Pack of 30</option>
-                  <option>Milk Chocolate Sticks, Pack of 30</option>
-                  <option>White Chocolate Sticks, Pack of 30</option>
-                  <option>Paan Chocolate Sticks, Pack of 30</option>
-                  <option>Mango Chocolate Sticks, Pack of 30</option>
-                  <option>Rasmalai Chocolate Sticks, Pack of 30</option>
-                  <option>Rose Chocolate Sticks, Pack of 30</option>
-                  <option>Strawberry Chocolate Sticks, Pack of 30</option>
-                  <option>Assorted Modaks, box of 11 pieces</option>
-                  <option>Dark Chocolate Modaks, box of 11 pieces</option>
-                  <option>Gulkand Modaks, box of 11 pieces</option>
-                  <option>Milk Chocolate Modaks, box of 11 pieces</option>
-                  <option>Paan Modaks, box of 11 pieces</option>
-                  <option>Roasted Almond Modaks, box of 11 pieces</option>
-                  <option>Triple-Layer Modaks, box of 11 pieces</option>
-                  <option>White Chocolate Modaks, box of 11 pieces</option>
-                  <option>Customized Gift Boxes</option>
-                  <option>Customized Chocolate</option>
-                  <option>I don't know what I want yet, I want to talk to the chocolatier</option>
-                </select>
-                <div class="invalid-feedback">Please choose a product.</div>
-              </div>
-              <div class="col-md-5">
-                <label for="orderQuantity" class="form-label">Quantity / boxes *</label>
-                <input type="number" class="form-control" id="orderQuantity" min="1" value="1" required>
               </div>
               <div class="col-md-6">
                 <label for="deliveryCity" class="form-label">Delivery city *</label>
@@ -1062,15 +1123,12 @@
                   </div>
                 </div>
               </div>
-              <div class="col-12">
-                <p>Minimum Order Amount: ₹350/-.</p>
-              </div>
             </div>
             <div id="formNotice" class="alert mt-3 d-none" role="alert"></div>
           </div>
           <div class="modal-footer">
             <button type="button" class="btn btn-outline-light-custom" data-bs-dismiss="modal">Cancel</button>
-            <button type="submit" class="btn btn-gold"><i class="bi bi-whatsapp me-2"></i>Continue to WhatsApp</button>
+            <button id="submitOrderButton" type="submit" class="btn btn-gold"><i class="bi bi-whatsapp me-2"></i>Continue to WhatsApp</button>
           </div>
         </form>
       </div>
