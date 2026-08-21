@@ -1,0 +1,298 @@
+/* =========================================
+   FLOATING ORDER BUTTON
+========================================= */
+
+.floating-order {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1040;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    min-height: 52px;
+    padding: 0 16px;
+
+    border: 1px solid #c9a45c;
+    border-radius: 50px;
+
+    background: #c9a45c;
+    color: #080909;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .7px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .32);
+
+    cursor: pointer;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+
+    transition:
+        opacity .2s ease,
+        visibility .2s ease,
+        transform .2s ease,
+        background-color .2s ease;
+}
+
+.floating-order.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.floating-order:hover {
+    background: #d9b46a;
+}
+
+.floating-order i {
+    font-size: 18px;
+}
+
+.cart-count {
+    min-width: 22px;
+    height: 22px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 5px;
+
+    border-radius: 50px;
+
+    background: #080909;
+    color: #ffffff;
+
+    font-size: 11px;
+}
+
+
+/* =========================================
+   CART INSIDE MODAL
+========================================= */
+
+.order-cart-section {
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+
+    border-bottom: 1px solid rgba(255,255,255,.1);
+}
+
+.order-cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    margin-bottom: 16px;
+}
+
+.order-cart-header h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 21px;
+}
+
+.clear-cart-button {
+    border: 0;
+    background: transparent;
+
+    color: #999;
+    font-size: 12px;
+
+    cursor: pointer;
+}
+
+.clear-cart-button:hover {
+    color: #ffffff;
+}
+
+
+/* Individual item */
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 16px;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid rgba(255,255,255,.07);
+}
+
+.cart-item:last-child {
+    border-bottom: 0;
+}
+
+.cart-item-name {
+    margin: 0 0 4px;
+
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.cart-item-variant {
+    margin: 0;
+
+    color: #8f8f8f;
+
+    font-size: 12px;
+}
+
+.cart-item-right {
+    text-align: right;
+}
+
+.cart-item-price {
+    display: block;
+
+    margin-bottom: 9px;
+
+    color: #d9ad55;
+
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+/* quantity */
+
+.cart-quantity {
+    display: inline-flex;
+    align-items: center;
+
+    border: 1px solid rgba(201,164,92,.35);
+    border-radius: 4px;
+
+    overflow: hidden;
+}
+
+.cart-quantity button {
+    width: 30px;
+    height: 30px;
+
+    border: 0;
+
+    background: transparent;
+    color: #ffffff;
+
+    cursor: pointer;
+}
+
+.cart-quantity button:hover {
+    background: rgba(201,164,92,.12);
+}
+
+.cart-quantity span {
+    min-width: 28px;
+    text-align: center;
+
+    color: #ffffff;
+    font-size: 12px;
+}
+
+.remove-cart-item {
+    display: block;
+
+    margin: 8px 0 0 auto;
+
+    border: 0;
+    background: transparent;
+
+    color: #777;
+
+    padding: 0;
+
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+.remove-cart-item:hover {
+    color: #d9ad55;
+}
+
+
+/* total */
+
+.cart-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+
+    margin-top: 18px;
+    padding-top: 16px;
+
+    border-top: 1px solid rgba(201,164,92,.3);
+}
+
+.cart-total-row span {
+    color: #aaa;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    font-size: 25px;
+}
+
+.cart-total-row strong {
+    color: #d9ad55;
+
+    font-size: 25px;
+    line-height: 1;
+}
+
+
+/* Add button feedback */
+
+.add-to-order.added {
+    background: #c9a45c;
+    border-color: #c9a45c;
+    color: #080909;
+}
+
+
+/* Mobile */
+
+@media (max-width: 575.98px) {
+
+    .floating-order {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .cart-item {
+        gap: 10px;
+    }
+
+}
+
+.minimum-order-status {
+    margin-top: 10px;
+
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: right;
+
+    color: #999;
+}
+
+.minimum-order-status.not-reached {
+    color: #d9ad55;
+}
+
+.minimum-order-status.reached {
+    color: #8fae83;
+}
+
+#submitOrderButton:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
