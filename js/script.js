@@ -17,10 +17,47 @@ $(function () {
   const orderModalElement = document.getElementById("orderModal");
   const orderModal = new bootstrap.Modal(orderModalElement);
 
+  /*
   $(".order-trigger").on("click", function () {
     const product = $(this).data("product") || "General chocolate order";
     $("#productName").val(product);
     orderModal.show();
+  });
+  */
+  document.querySelectorAll('.order-trigger').forEach(function(button) {
+
+    button.addEventListener('click', function() {
+
+      const product = this.dataset.product || '';
+      const productSelect = document.getElementById('productName');
+
+      if (product && productSelect) {
+
+        let optionExists = false;
+
+        Array.from(productSelect.options).forEach(function(option) {
+            if (option.value === product) {
+                optionExists = true;
+            }
+        });
+
+        // If selected product/variant is not already in the modal selector,
+        // add it dynamically
+        if (!optionExists) {
+            const newOption = new Option(product, product, true, true);
+            productSelect.add(newOption);
+        }
+
+        // Select it
+        productSelect.value = product;
+      }
+
+        const modalElement = document.getElementById('orderModal');
+        const modal = bootstrap.Modal.getOrCreateInstance(modalElement);
+
+        modal.show();
+    });
+
   });
 
   const phoneInput = document.getElementById("customerPhone");
@@ -175,4 +212,37 @@ document.addEventListener("DOMContentLoaded", () => {
             c = bootstrap.Collapse.getInstance(menu);
         if (c) c.hide()
     }))
+});
+
+/* =========================================
+   PRODUCT VARIATIONS
+========================================= */
+
+document.querySelectorAll('.product-with-variants').forEach(function(card) {
+
+    const select = card.querySelector('.variant-select');
+    /*const priceElement = card.querySelector('.product-price');*/
+    const priceValue = card.querySelector('.price-value');
+    const variantLabel = card.querySelector('.selected-variant');
+    const orderButton = card.querySelector('.variant-order-button');
+
+    const productName = card.dataset.productName;
+
+    if (!select) return;
+
+    select.addEventListener('change', function() {
+
+        const selectedOption = select.options[select.selectedIndex];
+
+        const variant = selectedOption.value;
+        const price = selectedOption.dataset.price;
+
+        variantLabel.textContent = variant;
+        priceValue.textContent = price;
+
+        orderButton.dataset.product =
+            productName + ', ' + variant + ', ₹' + price;
+
+    });
+
 });
